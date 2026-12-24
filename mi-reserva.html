@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Reserva - Blanquita Viajes</title>
+    
+    <!-- Tipografía Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AQUÍ ESTÁ EL ENLACE MÁGICO: Esto conecta tu HTML con tu nuevo CSS -->
+    <link rel="stylesheet" href="css/mi-reserva.css">
+
+</head>
+<body>
+    <!-- Fondo oscurecido -->
+    <div class="overlay-reserva"></div>
+
+    <!-- Tarjeta central con efecto cristal y fondo blanco -->
+    <div class="tarjeta-reserva">
+        
+        <!-- logotipo  -->
+      <div class="logo-caja">
+    <img src="image/Blanquita-viajes-LOGO.png" alt="Logo" class="logo-imagen">
+    </div>
+
+        
+        <!-- Formulario de consulta -->
+        <form action="#" method="POST">
+            <div class="form-group-reserva">
+                <div class="input-con-icono">
+                    <!-- Ícono de ticket/reserva -->
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"></path><path d="M13 5v2"></path><path d="M13 17v2"></path><path d="M13 11v2"></path></svg>
+                    <input type="text" id="reserva" class="input-reserva" placeholder="Número de reserva *" required>
+                </div>
+            </div>
+
+            <div class="form-group-reserva">
+                <div class="input-con-icono">
+                    <!-- Ícono de usuario/identificación -->
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <input type="text" id="identificacion" class="input-reserva" placeholder="Número de identificación *" required>
+                </div>
+            </div>
+
+            <!-- Aviso de campos obligatorios -->
+        <p class="aviso-requeridos">Por favor, completa los campos con <span class="asterisco-rojo">*</span></p>
+
+            <button type="submit" class="btn-ingresar">Ingresar</button>
+        </form>
+
+        <!-- Enlace de retorno -->
+        <a href="index.html" class="volver-inicio">Regresar a www.paquetesdeviajesw.com</a>
+    </div>
+
+</body>
+</html>
+
+
+

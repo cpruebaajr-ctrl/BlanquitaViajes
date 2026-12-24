@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blanquita Viajes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- LOGO + NAVBAR ENCABEZADO.HTML -->
+
+    <div id="encabezado-container">
+
+    </div>
+    <!-- FRANJA MARQUEE SUPERIOR -->
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <span>
+                    📱 <strong>Chatea con nosotros:</strong> WhatsApp +57 318 385 0654
+                    <a href="https://wa.me/573183850654" target="_blank" class="btn-exito">¡Cotiza ya!</a>
+                </span>
+                <span class="separador">|</span>
+                <span>
+                    ✨ <strong>¡Tus 15 de ensueño!</strong> Viajes inolvidables con todo incluido 🎉
+                    <a href="mis15.html" class="btn-exito">¡Ver planes!</a>
+                </span>
+                <span class="separador">|</span>
+                <span>
+                    🌍 <strong>¡Recorre el mundo!</strong> Circuitos exclusivos por Europa, Asia y Medio Oriente
+                    <a href="destinos.html" class="btn-exito">¡Descubrir!</a>
+                </span>
+                <span class="separador">|</span>
+                <span>
+                    💳 <strong>¡Hazlo realidad!</strong> Programa tu viaje pagando a cuotas
+                    <a href="cotizar.html" class="btn-exito">¡Ver más!</a>
+                </span>
+                <span class="separador">|</span>
+                <!-- DUPLICADO PARA EL BUCLE INFINITO -->
+                <span>
+                    📱 <strong>Chatea con nosotros:</strong> WhatsApp +57 318 385 0654
+                    <a href="https://wa.me/573183850654" target="_blank" class="btn-exito">¡Cotiza ya!</a>
+                </span>
+                <span class="separador">|</span>
+                <span>
+                    ✨ <strong>¡Tus 15 de ensueño!</strong> Viajes inolvidables con todo incluido 🎉
+                    <a href="mis15.html" class="btn-exito">¡Ver planes!</a>
+                </span>
+                <span class="separador">|</span>
+                <span>
+                    🌍 <strong>¡Recorre el mundo!</strong> Circuitos exclusivos por Europa, Asia y Medio Oriente
+                    <a href="destinos.html" class="btn-exito">¡Descubrir!</a>
+                </span>
+                <span class="separador">|</span>
+                <span>
+                    💳 <strong>¡Hazlo realidad!</strong> Programa tu viaje pagando a cuotas
+                    <a href="cotizar.html" class="btn-exito">¡Ver más!</a>
+                </span>
+                <span class="separador">|</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER CARRUSEL -->      
+    <section class="carrusel">
+        <div class="carrusel-tarjetas">
+            <div class="slide active">
+                <img src="image/1.webp" alt="Hoteles y Paquetes" class="slide-bg">
+                <img src="image/1.1.webp" alt="Personas Hoteles" class="slide-fg">
+            </div>
+
+            <div class="slide">
+                <img src="image/2.webp" alt="Tours y Circuitos" class="slide-bg">
+                <img src="image/2.1.webp" alt="Personas Tours" class="slide-fg">
+            </div>
+
+            <div class="slide">
+                <img src="image/3.webp" alt="Cruceros y Experiencias" class="slide-bg">
+                <img src="image/3 (1).webp" alt="Personas Cruceros" class="slide-fg">
+            </div>
+
+            <button class="prev-btn">&#10094;</button>
+            <button class="next-btn">&#10095;</button>
+
+            <a href="ofertas.html" class="btn-carrusel">Ver más</a>
+        </div>
+    </section>
+
+    <div class="titulo">
+        <h1 id="titulo-principal"><em>¿A dónde nos vamos? Elige tu próximo destino</em></h1>
+    </div>
+
+    <!-- MOTOR DE BÚSQUEDA -->
+    <section class="motor-busqueda">
+        <div class="buscador-pestanas">
+            <button class="pestana-item activa" onclick="cambiarPestana('hotel')">Hotel</button>
+            <button class="pestana-item" onclick="cambiarPestana('vuelo-hotel')">Vuelo + Hotel</button>
+            <button class="pestana-item" onclick="cambiarPestana('excursiones')">Excursiones</button>
+            <button class="pestana-item" onclick="cambiarPestana('mis-15')">Mis 15</button>
+        </div>
+
+        <div class="buscador-caja-inputs" id="contenedor-caja">
+            <div class="buscador-titulos">
+                <h2 id="titulo-buscador">Busca un hotel</h2>
+                <p id="subtitulo-buscador"><em>Increíbles alojamientos a precios incomparables</em></p>
+            </div>
+
+            <!-- BLOQUE A: INPUTS NORMALES (Hotel / Vuelo+Hotel) -->
+            <div class="fila-inputs" id="inputs-normales">
+                <div class="campo-bloque flex-2">
+                    <label>DESTINO</label>
+                    <div class="input-grupo contenedor-desplegable">
+                        <span class="icono">📍</span>
+                        <input type="text" placeholder="Ciudad, país u hotel" id="input-destino">
+                        <span class="flecha-indicadora">▼</span>
+
+                        <div class="submenu-destinos" id="lista-destinos">
+                            <div class="destino-item"><span>🏝️ San Andrés, Colombia</span></div>
+                            <div class="destino-item"><span>🏰 Cartagena, Colombia</span></div>
+                            <div class="destino-item"><span>🌄 Eje Cafetero, Colombia</span></div>
+                            <div class="destino-item"><span>🏖️ Cancún, México</span></div>
+                            <div class="destino-item"><span>🌆 Medellín, Colombia</span></div>
+                            <div class="destino-item"><span>🏝️ Santa Marta, Colombia</span></div>
+                            <div class="destino-item"><span>🌄 Amazonas, Colombia</span></div>
+                            <div class="destino-item"><span>🌋 Punta Cana, Rep. Dominicana</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campo-bloque flex-2">
+                    <label>CHECK-IN / CHECK-OUT</label>
+                    <div class="input-grupo fechas-unidas-box">
+                        <span class="icono">📅</span>
+                        <input type="date" class="input-fecha-item" title="Check-in">
+                        <span class="separador-guion">—</span>
+                        <input type="date" class="input-fecha-item" title="Check-out">
+                    </div>
+                </div>
+
+                <div class="campo-bloque flex-2">
+                    <label>VIAJEROS</label>
+                    <div class="input-grupo contenedor-desplegable">
+                        <span class="icono">👤</span>
+                        <input type="text" value="2 adultos · 0 niños · 1 habitación" readonly style="cursor: pointer;">
+                        <span class="flecha-indicadora">▼</span>
+
+                        <div class="tarjeta-huespedes">
+                            <div class="huesped-fila">
+                                <div class="huesped-info"><strong>Adultos</strong></div>
+                                <div class="controles-contador">
+                                    <button type="button" class="btn-contador">-</button>
+                                    <span class="valor-contador">2</span>
+                                    <button type="button" class="btn-contador">+</button>
+                                </div>
+                            </div>
+                            <div class="huesped-fila">
+                                <div class="huesped-info"><strong>Niños</strong><small>2 hasta 8 años</small></div>
+                                <div class="controles-contador">
+                                    <button type="button" class="btn-contador">-</button>
+                                    <span class="valor-contador">0</span>
+                                    <button type="button" class="btn-contador">+</button>
+                                </div>
+                            </div>
+                            <div class="huesped-fila">
+                                <div class="huesped-info"><strong>Infantes</strong><small>Menores de 23 meses</small></div>
+                                <div class="controles-contador">
+                                    <button type="button" class="btn-contador">-</button>
+                                    <span class="valor-contador">0</span>
+                                    <button type="button" class="btn-contador">+</button>
+                                </div>
+                            </div>
+                            <div class="huesped-fila">
+                                <div class="huesped-info"><strong>Habitaciones</strong></div>
+                                <div class="controles-contador">
+                                    <button type="button" class="btn-contador">-</button>
+                                    <span class="valor-contador">1</span>
+                                    <button type="button" class="btn-contador">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campo-bloque boton-contenedor">
+                    <label>&nbsp;</label>
+                    <button class="btn-buscar-accion">Buscar</button>
+                </div>
+            </div>
+
+            <!-- BLOQUE B: INFO MIS 15 -->
+            <div id="info-mis-15" class="fila-inputs-15" style="display: none;">
+                <div class="campo-bloque flex-2">
+                    <label>FECHA</label>
+                    <div class="input-grupo contenedor-desplegable">
+                        <span class="icono">✨</span>
+                        <input type="text" value="Del 27 al 31 de enero de 2027" id="input-fecha-15" readonly style="cursor: pointer;">
+                        <span class="flecha-indicadora">▼</span>
+
+                        <div class="submenu-destinos" id="lista-fechas-15">
+                            <div class="fecha-item-15 destino-item"><span>✨ Del 27 al 31 de enero de 2027</span></div>
+                            <div class="fecha-item-15 destino-item"><span>🌸 Próximamente: Marzo de 2027</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campo-bloque boton-contenedor">
+                    <label>&nbsp;</label>
+                    <button class="btn-buscar-accion btn-rosa">Ver Plan</button>
+                </div>
+            </div>
+
+            <!-- BLOQUE C: EXCURSIONES / CIRCUITOS -->
+            <div id="info-excursiones" class="fila-inputs-15" style="display: none;">
+                <div class="campo-bloque flex-2">
+                    <label>CIRCUITO Y SALIDA</label>
+                    <div class="input-grupo contenedor-desplegable">
+                        <span class="icono">🌍</span>
+                        <input type="text" value="Europa 2027 (Salida: 20 Feb · 19 días, 17 noches)" id="input-circuito" readonly style="cursor: pointer;">
+                        <span class="flecha-indicadora">▼</span>
+
+                        <div class="submenu-destinos" id="lista-circuitos">
+                            <div class="circuito-opcion destino-item"><span>🗺️ Europa 2027 (Salida: 20 Feb · 19 días, 17 noches)</span></div>
+                            <div class="circuito-opcion destino-item"><span>🗺️ Bienvenidos a Europa (Salida: 20 Mar · 17 días, 15 noches)</span></div>
+                            <div class="circuito-opcion destino-item"><span>🗺️ Turquía y Egipto (Salida: 1 al 18 Mar · 18 días, 16 noches)</span></div>
+                            <div class="circuito-opcion destino-item"><span>🗺️ Perú, tierra de los incas (Salida: 3 May · 8 días, 7 noches)</span></div>
+                            <div class="circuito-opcion destino-item"><span>🗺️ Carnaval de Río (Salida: 8 Feb · 5 días, 4 noches)</span></div>
+                            <div class="circuito-opcion destino-item"><span>🗺️ Turquía (Salida: 21 Feb al 2 Mar · 10 días)</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campo-bloque boton-contenedor">
+                    <label>&nbsp;</label>
+                    <button class="btn-buscar-accion">Buscar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- POR QUE ELEGIRNOS -->
+<div class="encabezado-porque-elegirnos" style="text-align: center; margin: 50px 0 25px 0;">
+    <h2 style="color: #d20606; font-size: 33px; font-weight: 700; margin-bottom: 10px;">
+        ¡Donde los pretextos para viajar sobran!
+    </h2>
+    <h3 style="color: #1800ad; font-size: 18px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">
+        AL RESERVAR CON NOSOTROS TENDRÁS
+    </h3>
+</div>
+
+<!-- VIDEO / IMAGEN RESPONSIVA -->
+<section class="barra-beneficios">
+    <div class="contenedor-video">
+        <!-- Video para Escritorio (PC) -->
+        <video autoplay loop muted playsinline class="video-beneficios">
+            <source src="image/gif.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+
+        <!-- Imagen estática para Móvil (puedes cambiar la ruta por la imagen que prefieras) -->
+        <img src="image/beneficios.webp" alt="Beneficios" class="imagen-beneficios-movil">
+    </div>
+</section>
+      
+    <!-- OFERTAS Y CARRUSRL -->
+    <section class="contenedor-ofertas">
+        <div class="texto-turistico">
+            <h2><em>Ofertas especiales en hoteles y destinos</em></h2>
+            
+            <!-- TEXTO PARA ESCRITORIO (Largo y completo) -->
+            <p class="texto-escritorio">
+                Encuentra las mejores oportunidades para disfrutar de tus próximas vacaciones. 
+                <strong>Desde una escapada a la Ciudad de la Eterna Primavera, pasando por el mar de los siete colores, hasta un recorrido por la Ciudad del Amor: vive Colombia y el mundo de la forma que quieras.</strong> 
+                Con <strong>Blanquita Viajes RNT 113710</strong>, explora nuestras opciones nacionales y de Europa y encuentra tu paquete ideal: vuelo + hotel, alojamiento, circuitos y más.
+            </p>
+
+            <!-- TEXTO PARA MÓVIL (Corto y directo con sus etiquetas strong) -->
+            <p class="texto-movil">
+                Encuentra las mejores oportunidades para disfrutar de tus próximas vacaciones. 
+                <strong>encuentra tu plan ideal: vuelo + hotel, alojamiento, circuitos y más.</strong>
+            </p>
+        </div>
+
+
+        <!-- 4 Tarjetas-Botones Superiores -->
+        <section class="fila-botones-destinos">
+            <article class="tarjeta-destino-btn activa" onclick="seleccionarCategoria('nacionales', this)">
+                <img src="image/col.webp" alt="Destinos Nacionales">
+                <div class="capa-oscura"></div>
+                <span class="texto-destino-btn">Nacional</span>
+            </article>
+
+            <article class="tarjeta-destino-btn" onclick="seleccionarCategoria('europaes', this)">
+                <img src="image/europa.webp" alt="Europa y Circuitos">
+                <div class="capa-oscura"></div>
+                <span class="texto-destino-btn">Europa &amp; Circuitos</span>
+            </article>
+
+            <article class="tarjeta-destino-btn" onclick="seleccionarCategoria('internacionales', this)">
+                <img src="image/internacionales.webp" alt="Destinos Internacionales">
+                <div class="capa-oscura"></div>
+                <span class="texto-destino-btn">Internacionales</span>
+            </article>
+
+            <article class="tarjeta-destino-btn" onclick="seleccionarCategoria('cruceros', this)">
+                <img src="image/crucero.webp" alt="Cruceros">
+                <div class="capa-oscura"></div>
+                <span class="texto-destino-btn">Cruceros</span>
+            </article>
+        </section>
+
+        <!-- CONTENEDORES DE FLYERS -->
+        <section class="contenedor-flyers-desplegados">
+            
+            <!-- 1. NACIONALES -->
+            <div class="bloque-categoria-carrusel" id="bloque-nacionales">
+                <div class="panel-flyers-wrapper">
+                    <button class="carrusel-btn izq" onclick="moverCarrusel('nacionales', -1)">&#10094;</button>
+                    <div class="panel-flyers" id="flyers-nacionales">
+                        <div class="flyer-item"><img src="image/adz-2.webp" alt="Flyer San Andrés"></div>
+                        <div class="flyer-item"><img src="image/ctg.webp" alt="Flyer Cartagena"></div>
+                        <div class="flyer-item"><img src="image/mde.webp" alt="Flyer Medellín"></div>
+                        <div class="flyer-item"><img src="image/axm.webp" alt="Flyer Eje Cafetero"></div>
+                        <div class="flyer-item"><img src="image/rch.webp" alt="Flyer La Guajira"></div>
+                        <div class="flyer-item"><img src="image/san-gil.webp" alt="Flyer San Gil"></div>
+                        <div class="flyer-item"><img src="image/adz-nov.webp" alt="Flyer San Andrés Noviembre"></div>
+                        <div class="flyer-item"><img src="image/axm-fin-año.webp" alt="Flyer Eje Cafetero Fin de Año"></div>
+                        <div class="flyer-item"><img src="image/smr.webp" alt="Flyer Santa Marta"></div>
+                        <div class="flyer-item"><img src="image/adz-fin-año.webp" alt="Flyer San Andrés Fin de Año"></div>
+                        <div class="flyer-item"><img src="image/fin-año.webp" alt="Flyer Fin de Año"></div>
+                        <div class="flyer-item"><img src="image/adz.png" alt="Flyer San Andrés"></div>
+                    </div>
+                    <button class="carrusel-btn der" onclick="moverCarrusel('nacionales', 1)">&#10095;</button>
+                </div>
+                <div class="carrusel-puntos" id="puntos-nacionales"></div>
+            </div>
+
+            <!-- 2. EUROPAES -->
+            <div class="bloque-categoria-carrusel" id="bloque-europaes" style="display: none;">
+                <div class="panel-flyers-wrapper">
+                    <button class="carrusel-btn izq" onclick="moverCarrusel('europaes', -1)">&#10094;</button>
+                    <div class="panel-flyers" id="flyers-europaes">
+                        <div class="flyer-item"><img src="image/TURQUIA-1.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/ESPAÑA.webp" alt="Europa"></div>
+                        <div class="flyer-item"><img src="image/EUR-NAVIDAD.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/EGIPTO-TURQUIA.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/EUR-FEBRERO.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/TURQUIA-GRECIA.webp" alt="Europa"></div>
+                        <div class="flyer-item"><img src="image/EUROPA-MARZO.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/EUROPA-MAYO.webp" alt="Flyer Europa"></div>
+                    </div>
+                    <button class="carrusel-btn der" onclick="moverCarrusel('europaes', 1)">&#10095;</button>
+                </div>
+                <div class="carrusel-puntos" id="puntos-europaes"></div>
+            </div>
+
+            <!-- 3. INTERNACIONALES -->
+            <div class="bloque-categoria-carrusel" id="bloque-internacionales" style="display: none;">
+                <div class="panel-flyers-wrapper">
+                    <button class="carrusel-btn izq" onclick="moverCarrusel('internacionales', -1)">&#10094;</button>
+                    <div class="panel-flyers" id="flyers-internacionales">
+                        <div class="flyer-item"><img src="image/PERU.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/PUERTO PLATA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/CABOS.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/TURQUIA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/RIO.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/CHINA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/PUNTA CANA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/JAPON.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/SANTO DOMINGO.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/TAILANDIA.webp" alt="Flyer internacionales"></div>
+                    </div>
+                    <button class="carrusel-btn der" onclick="moverCarrusel('internacionales', 1)">&#10095;</button>
+                </div>
+                <div class="carrusel-puntos" id="puntos-internacionales"></div>
+            </div>
+
+            <!-- 4. CRUCEROS -->
+            <div class="bloque-categoria-carrusel" id="bloque-cruceros" style="display: none;">
+                <div class="panel-flyers-wrapper">
+                    <button class="carrusel-btn izq" onclick="moverCarrusel('cruceros', -1)">&#10094;</button>
+                    <div class="panel-flyers" id="flyers-cruceros">
+                        <div class="flyer-item"><img src="image/crucero-miami.webp" alt="Flyer Cruceros"></div>
+                    </div>
+                    <button class="carrusel-btn der" onclick="moverCarrusel('cruceros', 1)">&#10095;</button>
+                </div>
+                <div class="carrusel-puntos" id="puntos-cruceros"></div>
+            </div>
+
+        </section>
+
+        <!-- FRANJA MARQUEE INTERIOR CONTENIDA -->
+        <div class="aviso-legal-marquee">
+            <div class="marquee-content">
+                <span>✦ <strong>Información Importante:</strong> Precios sujetos a cambios sin previo aviso · Aplican términos y condiciones · Plazas sujetas a disponibilidad y reserva · Por favor, consulta con tu asesor de confianza. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                <span>✦ <strong>Información Importante:</strong> Precios sujetos a cambios sin previo aviso · Aplican términos y condiciones · Plazas sujetas a disponibilidad y reserva · Por favor, consulta con tu asesor de confianza. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+            </div>
+        </div>
+    </section>
+
+    </div>
+</section>
+
+<!--NTROS DESTACADOS-->
+<section id="lo-mas-buscado" class="seccion-modulos">
+    <div class="contenedor-modulos">
+
+        <!-- CONTENEDOR DEL CARRUSEL DE TARJETAS  -->
+        <div class="carrusel-tarjetas-contenedor">
+
+            <!-- BLOQUE 1: PASADÍAS-->
+<!--NTROS DESTACADOS-->
+<section id="lo-mas-buscado" class="seccion-modulos">
+    <div class="contenedor-modulos">
+
+        <!-- CONTENEDOR DEL CARRUSEL DE TARJETAS  -->
+        <div class="carrusel-tarjetas-contenedor">
+
+            <!-- BLOQUE 1: PASADÍAS-->
+            <div class="tarjeta-modulo tarjeta-activa" data-indice="0">
+                
+                <!-- Título principal DENTRO de la tarjeta, centrado -->
+                <div class="contenedor-titulo-interno">
+                    <h2 class="titulo-interno-destacado">Nuestros <em>destacados</em></h2>
+                </div>
+
+                <div class="cuerpo-tarjeta-grid">
+                    <div class="contenido-modulo">
+                        <h3 class="subtitulo-modulo">Pasadías</h3>
+                        
+                        <p class="texto-modulo texto-escritorio">
+                            Escápate de la rutina. Recorre las <strong>calles empedradas de Villa de Leyva + Chiquinquirá + Ráquira</strong> o relájate en los <strong>Termales de Paipa + Pantano de Vargas</strong> – desde $150.000 x persona. Si prefieres un divertido día de sol rodeado de piscinas y recreación, acompáñanos a <strong>Playa Hawái</strong> – desde $180.000 x persona.
+                        </p>
+                      <p class="texto-modulo texto-movil">
+                        Escápate de la rutina a <strong>Villa de Leyva</strong> o <strong>Termales de Paipa</strong> desde $150.000 x persona, o disfruta un día de sol en <strong>Playa Hawái</strong> desde $180.000 x persona.
+                        </p>
+
+                        <ul class="lista-modulo">
+                            <li><strong>Incluye:</strong> Transporte desde Bogotá, desayuno sencillo, entradas (según aplique) y guía.</li>
+                            <li><strong>No incluye:</strong> Almuerzo, consumos en carretera, asistencia médica, servicios y gastos no especificados.</li>
+                        </ul>
+                        <a href="image/planes-boyaca.jpg" target="_blank" rel="noopener noreferrer" class="boton-modulo">Explorar Pasadías</a>
+                    </div>
+                    <div class="contenedor-imagen-modulo">
+                        <div class="envoltorio-marco-imagen-azul">
+                            <img src="image/pasadia.webp" alt="Pasadías y excursiones" class="imagen-modulo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BLOQUE 2: RESEÑAS Y TESTIMONIOS -->
+            <div class="tarjeta-modulo" data-indice="1">
+                
+                <div class="contenedor-titulo-interno">
+                    <h2 class="titulo-interno-destacado">Nuestros <em>destacados</em></h2>
+                </div>
+
+                <div class="cuerpo-tarjeta-grid">
+                    <div class="contenido-modulo">
+                        <h3 class="subtitulo-modulo">Reseñas y <em>Testimonios</em></h3>
+                        <p class="texto-modulo">
+                            Nuestros viajeros comparten aquí sus reseñas y las experiencias que vivieron en sus viajes. No te quedes con las ganas, haz maletas y vive tu propia aventura. Recuerda que en <strong>Blanquita Viajes, tus sueños viajan con nosotros</strong>.
+                        </p>
+                        <a href="#" class="boton-modulo">Ver Testimonios</a>
+                    </div>
+                    <div class="contenedor-imagen-modulo">
+                        <div class="envoltorio-marco-imagen-azul">
+                            <img src="image/viajeros.webp" alt="Opiniones de viajeros" class="imagen-modulo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BLOQUE 3: HOTEL DEL MES -->
+            <div class="tarjeta-modulo" data-indice="2">
+                
+                <div class="contenedor-titulo-interno">
+                    <h2 class="titulo-interno-destacado">Nuestros <em>destacados</em></h2>
+                </div>
+
+                <div class="cuerpo-tarjeta-grid">
+                    <div class="contenido-modulo">
+                        <h3 class="subtitulo-modulo">Hotel del mes</h3>
+
+                <p class="texto-modulo texto-escritorio">
+                 Desde Amazonas hasta la Guajira, las mejores opciones de alojamiento en Colombia, seleccionadas mes a mes por su <strong>ubicación estratégica, comodidad y tarifa preferencial</strong>. Desde <strong>categoría turista ⭐️⭐️⭐️</strong> hasta <strong>categoría de lujo ⭐️⭐️⭐️⭐️⭐️</strong> adaptadas a tu estilo de viaje.
+                </p>
+
+                <p class="texto-modulo texto-movil">
+                Los mejores alojamientos en Colombia con <strong>ubicación estratégica y tarifa preferencial</strong>, desde <strong>hoteles categoría turista 3⭐️</strong> hasta <strong> categoria lujo 5⭐️</strong> adaptados a tu estilo.
+                </p>
+                        <ul class="lista-modulo">
+                            <li><strong>Incluye:</strong> Alojamiento según las noches seleccionadas, desayuno sencillo (según el plan del hotel).</li>
+                            <li><strong>No incluye:</strong> Gastos y servicios no especificados.</li>
+                        </ul>
+                        <a href="ofertas.html" class="boton-modulo">Consultar disponibilidad</a>
+                    </div>
+                    <div class="contenedor-imagen-modulo">
+                        <div class="envoltorio-marco-imagen-azul">
+                            <img src="image/let.webp" alt="Hotel del mes" class="imagen-modulo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLATTER -->
+<section class="seccion-newsletter" style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; background-color: #f4f6f8; padding: 14px 15px; border-top: 1px solid #e2e8f0; margin-top: 45px; margin-bottom: 35px; box-sizing: border-box;">
+    <div class="contenedor-newsletter" style="max-width: 1050px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 25px; align-items: center;">
+        
+        <!-- Columna Izquierda: Círculos con iconos de viaje -->
+        <div class="newsletter-info" style="padding-left: 10px; display: flex; flex-direction: column; gap: 10px;">
+            
+            <!-- iconos -->
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div style="width: 36px; height: 36px; background: #ffffff; border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.5 1.2c-.2.4 0 .9.4 1.1l5.5 3.3-3 3-2.2-.5c-.4-.1-.8.1-1 .4l-.6.8c-.2.3-.1.8.2 1l2.5 1.8 1.8 2.5c.2.3.7.4 1 .2l.8-.6c.3-.2.4-.6.4-1l-.5-2.2 3-3 3.3 5.5c.2.4.7.6 1.1.4l1.2-.5c.4-.2.6-.6.5-1.1z"></path>
+                    </svg>
+                </div>
+                
+                <div style="width: 36px; height: 36px; background: #ffffff; border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21h18"></path>
+                        <path d="M5 21V7l8-4v18"></path>
+                        <path d="M19 21V11l-6-4"></path>
+                        <path d="M9 9h1"></path>
+                        <path d="M9 13h1"></path>
+                        <path d="M9 17h1"></path>
+                    </svg>
+                </div>
+                
+                <div style="width: 36px; height: 36px; background: #ffffff; border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#003366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Títulos y descripción -->
+            <h2 style="font-size: 22px; font-weight: 800; color: #003366; margin: 0; line-height: 1.2;">
+                Conoce <span style="color: #CC0000; font-style: italic;">nuestras ofertas</span>
+            </h2>
+            <p style="color: #4a5568; font-size: 12px; line-height: 1.4; margin: 0;">
+                Entérate antes que nadie de planes únicos y promociones exclusivas para tu próximo viaje. Descubre destinos increíbles diseñados para ti.
+            </p>
+        </div>
+
+        <!-- Columna Derecha: Formulario -->
+        <div class="newsletter-formulario" style="background-color: #ffffff; padding: 12px 18px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+            <form style="display: flex; flex-direction: column; gap: 6px;">
+                <div>
+                    <label style="display: block; font-size: 10px; font-weight: 600; color: #2d3748; margin-bottom: 1px;">Nombre y apellidos</label>
+                    <input type="text" placeholder="Tu nombre completo" style="width: 100%; padding: 5px 8px; border: 1px solid #cbd5e0; border-radius: 4px; font-size: 11px; outline: none; box-sizing: border-box;">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
+                    <div>
+                        <label style="display: block; font-size: 10px; font-weight: 600; color: #2d3748; margin-bottom: 1px;">Correo electrónico *</label>
+                        <input type="email" placeholder="tucorreo@email.com" style="width: 100%; padding: 5px 8px; border: 1px solid #cbd5e0; border-radius: 4px; font-size: 11px; outline: none; box-sizing: border-box;" required>
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 10px; font-weight: 600; color: #2d3748; margin-bottom: 1px;">Teléfono</label>
+                        <input type="tel" placeholder="300 123 4567" style="width: 100%; padding: 5px 8px; border: 1px solid #cbd5e0; border-radius: 4px; font-size: 11px; outline: none; box-sizing: border-box;">
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: flex-start; gap: 4px; margin-top: 1px;">
+                    <input type="checkbox" id="terminos" required style="margin-top: 1px; cursor: pointer;">
+                    <label for="terminos" style="font-size: 8px; color: #718096; line-height: 1.2; cursor: pointer;">
+                        Con el diligenciamiento de mis datos acepto la política de tratamiento de datos personales.
+                    </label>
+                </div>
+
+                <button type="submit" style="background-color: #CC0000; color: #ffffff; border: none; padding: 7px; font-size: 12px; font-weight: 700; border-radius: 4px; cursor: pointer; margin-top: 2px; transition: background 0.2s;">
+                    Suscribirme
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- Flyer flotante -->
+<div id="flyer-flotante" class="flyer-flotante" role="dialog" aria-modal="true" aria-label="Aviso promocional">
+    <div class="flyer-flotante-ventana">
+        <button type="button" id="cerrar-flyer-flotante" class="flyer-flotante-cerrar" aria-label="Cerrar">&times;</button>
+        <img src="image/ruta-navidad (1) (1).jpg" alt="Flyer promocional - Blanquita Viajes" class="flyer-flotante-imagen">
+    </div>
+</div>
+
+
+ <!-- Contenedores modulares para Footer, WhatsApp y Cookies -->
+    <div id="footer-container" class="footer-contenedor-global"></div>
+    <div id="whatsapp-container"></div>
+    <div id="cookies-container"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+</body>
+</html>

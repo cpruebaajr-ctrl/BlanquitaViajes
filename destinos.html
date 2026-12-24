@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas y Paquetes - Paquetes de Viajes W</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Estilos generales -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="margin: 0; font-family: 'Poppins', sans-serif; background-color: #f8fafc; color: #1e293b;">
+
+    <!-- Contenedor del Encabezado (Navbar modular) -->
+    <div id="encabezado-container"></div>
+
+    <!-- HEADER / BANNER CON VIDEO REDUCIDO Y LIMPIO -->
+    <header style="position: relative; color: white; height: 240px; overflow: hidden; display: flex; align-items: center; justify-content: center; background-color: #001529;">
+        
+        <header class="banner-cotizar-imagen">
+        <img src="image/destinos-2.webp" alt="Banner Cotizar Vacaciones">
+        </div>
+    </header>
+        
+        <!-- Capa de oscurecimiento muy ligera -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 21, 41, 0.2); z-index: 2; pointer-events: none;"></div>
+    </header>
+
+    <!-- SECCIÓN DE CONTENIDO: NACIONALES E INTERNACIONALES -->
+    <main style="max-width: 1200px; margin: 50px auto; padding: 0 20px;">
+        
+        <!-- 1. DESTINOS NACIONALES -->
+        <section style="margin-bottom: 60px;">
+            <h2 style="font-size: 26px; font-weight: 700; color: #002147; border-bottom: 3px solid #2563eb; display: inline-block; padding-bottom: 5px; margin-bottom: 25px;">Destinos Nacionales</h2>
+            <p style="color: #64748b; font-size: 15px; margin-bottom: 20px;">Disfruta de los rincones más hermosos de nuestro país con todo incluido.</p>
+    
+            <div class="bloque-categoria-carrusel" id="bloque-nacionales">
+                <div class="panel-flyers-wrapper">
+                    <button class="carrusel-btn izq" onclick="moverCarrusel('nacionales', -1)">&#10094;</button>
+                    <div class="panel-flyers" id="flyers-nacionales">
+                        <div class="flyer-item"><img src="image/adz-2.webp" alt="Flyer San Andrés"></div>
+                        <div class="flyer-item"><img src="image/ctg.webp" alt="Flyer Cartagena"></div>
+                        <div class="flyer-item"><img src="image/ADZ_DIC.webp" alt="Flyer La Guajira"></div>
+                        <div class="flyer-item"><img src="image/mde.webp" alt="Flyer Medellín"></div>
+                        <div class="flyer-item"><img src="image/axm.webp" alt="Flyer Eje Cafetero"></div>
+                        <div class="flyer-item"><img src="image/rch.webp" alt="Flyer La Guajira"></div>
+                        <div class="flyer-item"><img src="image/san-gil.webp" alt="Flyer San Gil"></div>
+                        <div class="flyer-item"><img src="image/adz-nov.webp" alt="Flyer San Andrés Noviembre"></div>
+                        <div class="flyer-item"><img src="image/axm-fin-año.webp" alt="Flyer Eje Cafetero Fin de Año"></div>
+                        <div class="flyer-item"><img src="image/smr.webp" alt="Flyer Santa Marta"></div>
+                        <div class="flyer-item"><img src="image/adz-fin-año.webp" alt="Flyer San Andrés Fin de Año"></div>
+                        <div class="flyer-item"><img src="image/fin-año.webp" alt="Flyer Fin de Año"></div>
+                        <div class="flyer-item"><img src="image/adz.png" alt="Flyer San Andrés"></div>
+                    </div>
+                    <button class="carrusel-btn der" onclick="moverCarrusel('nacionales', 1)">&#10095;</button>
+                </div>
+                <div class="carrusel-puntos" id="puntos-nacionales"></div>
+            </div>
+        </section>
+
+        <!-- 2. DESTINOS INTERNACIONALES Y CIRCUITOS -->
+        <section style="margin-bottom: 60px;">
+            <h2 style="font-size: 26px; font-weight: 700; color: #002147; border-bottom: 3px solid #2563eb; display: inline-block; padding-bottom: 5px; margin-bottom: 25px;">Destinos Internacionales</h2>
+            <p style="color: #64748b; font-size: 15px; margin-bottom: 20px;">Cruza fronteras y vive experiencias inolvidables alrededor del mundo.</p>
+
+            <div class="bloque-categoria-carrusel" id="bloque-europaes">
+                <div class="panel-flyers-wrapper">
+                    <button class="carrusel-btn izq" onclick="moverCarrusel('europaes', -1)">&#10094;</button>
+                    <div class="panel-flyers" id="flyers-europaes">
+                        <div class="flyer-item"><img src="image/TURQUIA-1.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/ESPAÑA.webp" alt="Europa"></div>
+                        <div class="flyer-item"><img src="image/EUR-NAVIDAD.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/EGIPTO-TURQUIA.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/PERU.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/PUERTO PLATA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/CABOS.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/TURQUIA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/RIO.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/CHINA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/EUR-FEBRERO.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/TURQUIA-GRECIA.webp" alt="Europa"></div>
+                        <div class="flyer-item"><img src="image/PUNTA CANA.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/JAPON.webp" alt="Flyer internacionales"></div>
+                        <div class="flyer-item"><img src="image/EUROPA-MARZO.webp" alt="Flyer Europa"></div>
+                        <div class="flyer-item"><img src="image/EUROPA-MAYO.webp" alt="Flyer Europa"></div>
+                    </div>
+                    <button class="carrusel-btn der" onclick="moverCarrusel('europaes', 1)">&#10095;</button>
+                </div>
+                <div class="carrusel-puntos" id="puntos-europaes"></div>
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES ORGANIZADAS POR FILAS EQUILIBRADAS -->
+        <section style="margin: 80px 0 40px 0;">
+            <h2 style="text-align: center; font-size: 28px; font-weight: 700; color: #002147; margin-bottom: 40px;">Preguntas Frecuentes sobre las Ofertas</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                
+                <!-- COLUMNA IZQUIERDA -->
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    
+                    <!-- Fila 1: Separar paquete -->
+                    <details style="background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; border: 1px solid #e2e8f0;">
+                        <summary style="padding: 18px 20px; font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            ¿Cómo puedo separar o apartar mi paquete?
+                            <span style="color: #2563eb; font-size: 18px;">⌄</span>
+                        </summary>
+                        <p style="padding: 0 20px 18px 20px; margin: 0; font-size: 13px; color: #64748b; line-height: 1.5;">
+                            Manejamos diversas opciones de pago: menos de 5 días para tu viaje, debes cancelar el 100% de tu paquete. Menos de 15 días, puedes separar con el 50% de cuota inicial y el otro 50% pagarlo a abonos sujeto a aprobación. 7 días antes de la fecha de salida, tu plan debe estar completamente cancelado. 30 días o más: contamos con el plan separé, realizas un abono inicial y luego mes a mes vas a ir abonando a tu plan. Recuerda que el plan debe estar totalmente cancelado 30 días antes de la fecha de viaje</p>
+                    </details>
+
+                    <!-- Fila 2: Tipo de hotel -->
+                    <details style="background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; border: 1px solid #e2e8f0;">
+                        <summary style="padding: 18px 20px; font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            ¿Qué tipo de hotel y acomodación manejamos?
+                            <span style="color: #2563eb; font-size: 18px;">⌄</span>
+                        </summary>
+                        <p style="padding: 0 20px 18px 20px; margin: 0; font-size: 13px; color: #64748b; line-height: 1.5;">
+                            Tenemos varias opciones para ti: categoría turista (⭐ 2.5 estrellas), categoría turística superior (⭐⭐⭐ 3 estrellas), categoría superior (⭐⭐⭐⭐ 4 estrellas) y categoría de lujo (⭐⭐⭐⭐⭐ 5 estrellas). Cada flyer especifica el tipo de acomodación disponible o puedes consultarlo con tu agente. <strong>La habitación sencilla o de una sola persona requiere un suplemento adicional.</strong>
+                        </p>
+                    </details>
+
+                    <!-- Fila 3: Recomendaciones de viaje -->
+                    <details style="background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; border: 1px solid #e2e8f0;">
+                        <summary style="padding: 18px 20px; font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            ¿Qué recomendaciones debo tener al viajar?
+                            <span style="color: #2563eb; font-size: 18px;">⌄</span>
+                        </summary>
+                        <p style="padding: 0 20px 18px 20px; margin: 0; font-size: 13px; color: #64748b; line-height: 1.5;">
+                            <strong>Viajes Nacionales:</strong> Ten en cuenta que los ingresos al Archipiélago de San Andrés y Leticia requieren una tarjeta de turismo pagada directamente en el aeropuerto. Si viajas con menores de 18 años dentro del país, según el Código de Infancia y Adolescencia (Ley 1098 de 2006), se debe contar obligatoriamente con un permiso notariado del padre o padres que no viajen con el menor.<br><br>
+                            <strong>Viajes Internacionales:</strong> Debes contar con pasaporte vigente y la documentación exigida por el destino. En caso de viajar con menores de 18 años, es requisito indispensable presentar el permiso de salida debidamente autenticado en Notaría por los padres que no acompañen al menor.
+                        </p>
+                    </details>
+
+                </div>
+
+                <!-- COLUMNA DERECHA -->
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    
+                    <!-- Fila 1: Fechas -->
+                    <details style="background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; border: 1px solid #e2e8f0;">
+                        <summary style="padding: 18px 20px; font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            ¿Las ofertas aplican para viajar en cualquier fecha?
+                            <span style="color: #2563eb; font-size: 18px;">⌄</span>
+                        </summary>
+                        <p style="padding: 0 20px 18px 20px; margin: 0; font-size: 13px; color: #64748b; line-height: 1.5;">
+                            Cada flyer especifica detalladamente las fechas de salida disponibles, el tipo de alimentación, la acomodación, los traslados y los tours incluidos. Si requieres viajar en otra fecha diferente, puedes contactar a tu agente de viajes para personalizar tu experiencia. Precios sujetos a disponibilidad y cambios sin previo aviso.
+                        </p>
+                    </details>
+
+                    <!-- Fila 2: Ciudades y vuelos -->
+                    <details style="background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; border: 1px solid #e2e8f0;">
+                        <summary style="padding: 18px 20px; font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            ¿Desde qué ciudades salen los vuelos y los planes terrestres?
+                            <span style="color: #2563eb; font-size: 18px;">⌄</span>
+                        </summary>
+                        <p style="padding: 0 20px 18px 20px; margin: 0; font-size: 13px; color: #64748b; line-height: 1.5;">
+                            Para paquetes de vuelo + hotel (nacionales e internacionales) tenemos salidas desde cualquier ciudad del país (con sus respectivas conexiones o escalas si el destino lo requiere).  Los <strong>planes terrestres y pasadías tenemos únicamente salida desde Bogotá, en fechas seleccionadas</strong>
+                        </p>
+                    </details>
+
+                    <!-- Fila 3: Maleta de bodega -->
+                    <details style="background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; border: 1px solid #e2e8f0;">
+                        <summary style="padding: 18px 20px; font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            ¿Mi paquete vuelo + hotel incluye maleta de bodega?
+                            <span style="color: #2563eb; font-size: 18px;">⌄</span>
+                        </summary>
+                        <p style="padding: 0 20px 18px 20px; margin: 0; font-size: 13px; color: #64748b; line-height: 1.5;">
+                            <strong>No</strong>, Tu paquete vuelo + hotel incluye un artículo personal o morral de <strong>máximo 8 kg</strong> con las medidas establecidas por la aerolínea, <strong>40 x 25 x 20</strong>. En caso de requerir maleta de bodega, debes adquirirla en el counter de la aerolínea con costo adicional. <strong>Ten en cuenta que algunos circuitos por Europa y Turquía sí incluyen maleta de bodega de 23 kg, por lo que te sugerimos consultar con tu agente según el plan elegido.</strong> <strong>En caso de superar las medidas o el peso permitido, la aerolínea cobrará una penalización asumida por el viajero.</strong>  si requieres elementos de apoyo medicos como (insulina, tanques de oxígeno o silla de ruedas), por favor avísale previamente a tu agente de viajes.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    
+        <div id="redes-comunidad-container"></div>
+<!-- Contenedores modulares para Footer, WhatsApp y Cookies -->
+    <div id="footer-container" class="footer-contenedor-global"></div>
+    <div id="whatsapp-container"></div>
+    <div id="cookies-container"></div>
+
+    <!-- Script principal que ya tiene configurado el sistema modular -->
+    <script src="js/script.js"></script>
+</body>
+</html>

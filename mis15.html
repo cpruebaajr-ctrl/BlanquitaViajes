@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excursión de Quinceañeras - Blanquita Viajes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Contenedor del Encabezado (Navbar modular) -->
+    <div id="encabezado-container"></div>
+
+    <!-- BANNER PRINCIPAL CON VIDEO REDUCIDO -->
+    <header class="banner-mis15">
+        <video autoplay muted loop playsinline>
+            <source src="image/15.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+        <div class="banner-mis15-overlay"></div>
+    </header>
+
+    <!-- SECCIÓN DE PRESENTACIÓN DEL PRODUCTO -->
+    <main style="max-width: 1200px; margin: 60px auto; padding: 0 20px;">
+        
+        <section style="text-align: center; margin-bottom: 45px;">
+            <h2 style="font-size: 38px; font-weight: 800; color: #db2777; margin-bottom: 20px; letter-spacing: -0.5px;">
+                CELEBRA TUS QUINCEE AÑOS EN SAN ANDRÉS !!!
+            </h2>
+            <p style="font-size: 18.5px; color: #475569; max-width: 850px; margin: 0 auto 25px auto; line-height: 1.7;">
+                En <strong style="color: #002147;">Blanquita Viajes</strong> tenemos el plan ideal para quinceañeras: una experiencia llena de magia, momentos especiales y recuerdos para toda la vida.
+            </p>
+            <div style="margin-bottom: 30px;">
+                <a href="#" class="btn-mis15">Chatear con un asesor</a>
+            </div>
+        </section>
+
+        <!-- BANNER TODO INCLUIDO (Más pequeño y proporcionado) -->
+        <div class="banner-todo-incluido">
+            <img src="image/banner 15.webp" alt="Banner Todo Incluido Mis 15">
+        </div>
+
+        <!-- SECCIÓN DETALLE DE SALIDA Y GALERÍA -->
+   
+        <div class="info-salida-container">
+            <div>
+                <div style="font-size: 16px; font-weight: 700; color: #db2777; margin-bottom: 10px;">✈️ San Andrés Islas</div>
+                <h3 style="font-size: 28px; font-weight: 800; color: #002147; margin-bottom: 25px; line-height: 1.3;">
+                    FECHA DE SALIDA: 27 al 31 ENERO 2027
+                </h3>
+                
+                <!-- TEXTO PARA ESCRITORIO (Tus párrafos completos originales) -->
+                <div class="texto-escritorio">
+                    <p style="font-size: 16.5px; color: #475569; line-height: 1.8; margin-bottom: 20px;">
+                        Te invitamos a vivir una experiencia única que marcará el inicio de tu nueva etapa. 🏝️<br>
+                        Imagina un viaje lleno de magia, emoción y momentos que quedarán grabados en tu corazón para siempre y nosotros lo hacemos posible. 🌸💖
+                    </p>
+                    <p style="font-size: 16.5px; color: #475569; line-height: 1.8; margin-bottom: 20px;">
+                        Nuestra Excursión Exclusiva para Quinceañeras está pensada para ti, para que disfrutes de un evento que combine diversión, glamour y recuerdos inolvidables en un ambiente único. 
+                    </p>
+                    <p style="font-size: 16.5px; color: #475569; line-height: 1.8; margin-bottom: 30px;">
+                        ☀️ ¡No dejes pasar esta oportunidad única! Reserva tu lugar ahora y prepárate para vivir una experiencia que nunca olvidarás. 😎✨
+                    </p>
+                </div>
+
+                <!-- TEXTO PARA MÓVIL (Versión corta, limpia y directa) -->
+                <div class="texto-movil">
+                    <p style="font-size: 12.5px; color: #475569; line-height: 1.5; margin-bottom: 15px;">
+                        Te invitamos a vivir una experiencia mágica e inolvidable en San Andrés. 🏝️🌸 ¡Reserva tu lugar y prepárate para la mejor excursión de tu vida! 😎✨
+                    </p>
+                </div>
+
+                <div>
+                    <a href="#" class="btn-mis15">Reserva tu cupo</a>
+                </div>
+            </div>
+
+            <!-- GALERÍA / CARRUSEL -->
+            <div style="text-align: center;">
+                <div class="titulo-galeria-badge">
+                    Nuestras quinceañeras 👑
+                </div>
+                <div class="galeria-carrusel">
+                    <!-- Slide 1 -->
+                    <div class="galeria-slide active">
+                        <img src="image/mis15.webp" alt="Princesas de excursión 1">
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="galeria-slide">
+                        <img src="image/mis15 (1).webp" alt="Princesas de excursión 2">
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="galeria-slide">
+                        <img src="image/mis15 (2).webp" alt="Princesas de excursión 3">
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="galeria-slide">
+                        <img src="image/mis15 (3).webp" alt="Princesas de excursión 4">
+                    </div>
+
+                    <!-- Botones interactivos -->
+                    <button class="galeria-btn galeria-prev" onclick="cambiarGaleriaSlide(-1)">&#10094;</button>
+                    <button class="galeria-btn galeria-next" onclick="cambiarGaleriaSlide(1)">&#10095;</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE FLAYERS DE SALIDAS  4 CIUDADES -->
+        <section style="margin-bottom: 50px;">
+            <h3 style="font-size: 30px; font-weight: 800; color: #002147; text-align: center; margin-bottom: 12px;">
+                Elige tu ciudad de salida
+            </h3>
+            <p style="color: #64748b; font-size: 16.5px; text-align: center; margin-bottom: 35px;">
+                Fechas exclusivas: 27 al 31 Enero 2027. ¡Reserva tu cupo con anticipación!
+            </p>
+
+        <!-- FRANJA  -->
+            <div style="background: linear-gradient(135deg, #ec4899, #db2777); color: #ffffff; font-family: 'Poppins', sans-serif; text-align: center; padding: 20px 28px; border-radius: 16px; max-width: 950px; margin: 0 auto 35px auto; box-shadow: 0 6px 20px rgba(219, 39, 119, 0.3);">
+                <h3 style="font-size: 20px; font-weight: 700; color: #ffffff; margin: 0 0 10px 0; letter-spacing: -0.3px;">
+                    👑 Celebra <strong style="font-weight: 800;">esta nueva etapa de tu vida</strong> con una experiencia inolvidable.
+                </h3>
+                <p style="font-size: 15px; color: #ffffff; margin: 0; line-height: 1.5;">
+                    ¿Listos para la fiesta en San Andrés? Conoce nuestras próximas salidas en <span style="font-weight: 700; text-decoration: underline;">marzo, junio y otros meses de 2027</span>. ✈️💖
+                </p>
+            </div>
+
+            <div class="grid-flyers">
+                <!-- Flyer 1: Bogotá -->
+                <div class="tarjeta-flyer">
+                    <img src="image/XV-NOV-BOGOTA-600x918.png" alt="Mis 15 Desde Bogotá">
+                </div>
+                <!-- Flyer 2: Medellín -->
+                <div class="tarjeta-flyer">
+                    <img src="image/XV-NOV-MEDELLIN-600x944.png" alt="Mis 15 Desde Medellín">
+                </div>
+                <!-- Flyer 3: Cali -->
+                <div class="tarjeta-flyer">
+                    <img src="image/XV-NOV-CALI-600x918.png" alt="Mis 15 Desde Cali">
+                </div>
+                <!-- Flyer 4: Pereira -->
+                <div class="tarjeta-flyer">
+                    <img src="image/XV-NOV-PEREIRA-600x945.png" alt="Mis 15 Desde Pereira">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FRANJA FINAL DE REDES SOCIALES -->
+    <section class="seccion-redes-final">
+        <h3 style="font-size: 22px; font-weight: 700; color: #002147; margin: 0;">
+            Visita nuestras redes sociales para ver lo increíble que es esta excursión
+        </h3>
+        <div class="iconos-redes">
+            <!-- Facebook -->
+            <a href="#" class="icono-social" target="_blank" aria-label="Facebook">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="icono-social" target="_blank" aria-label="Instagram">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <!-- TikTok -->
+            <a href="#" class="icono-social" target="_blank" aria-label="TikTok">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contenedores modulares para Footer, WhatsApp y Cookies -->
+    <div id="footer-container"></div>
+    <div id="whatsapp-container"></div>
+    <div id="cookies-container"></div>
+
+    <!-- Scripts externos independientes -->
+    <script src="js/script.js"></script>
+    <script src="js/mis15.js"></script>
+</body>
+</html>

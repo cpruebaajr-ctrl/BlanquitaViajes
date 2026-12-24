@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizar Vacaciones - Blanquita Viajes</title>
+    <!-- Tipografía Poppins global -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="margin: 0; font-family: 'Poppins', sans-serif; background-color: #f8fafc; color: #1e293b;">
+
+    <!-- Contenedor del Encabezado (Navbar modular) -->
+    <div id="encabezado-container"></div>
+
+    <!-- BANNER SUPERIOR -->
+    <header class="banner-cotizar-imagen">
+        <img src="image/cotizar.png" alt="Banner Cotizar Vacaciones">
+        </div>
+    </header>
+
+    <!-- CUERPO DEL FORMULARIO DE COTIZACIÓN -->
+    <main>
+        <div class="cotizar-main-container">
+            <h2>Realiza tu cotización online</h2>
+
+            <form action="#" method="POST">
+                
+                <!-- Nombre Completo -->
+                <div class="form-grupo">
+                    <input type="text" class="form-control" placeholder="Tu Nombre Completo" required>
+                </div>
+
+                <!-- Correo electrónico -->
+                <div class="form-grupo">
+                    <input type="email" class="form-control" placeholder="Tu correo" required>
+                </div>
+
+                <!-- Teléfono / WhatsApp -->
+                <div class="form-grupo">
+                    <input type="tel" class="form-control" placeholder="Tu número de WhatsApp" required>
+                </div>
+
+                <!-- Ciudad de Origen -->
+                <div class="form-grupo">
+                    <input type="text" class="form-control" placeholder="Ciudad de Origen" required>
+                </div>
+
+                <!-- Ciudad de Destino -->
+                <div class="form-grupo">
+                    <input type="text" class="form-control" placeholder="Ciudad de Destino" required>
+                </div>
+
+                <!-- Número de pasajeros -->
+                <div class="form-grupo">
+                    <input type="number" class="form-control" placeholder="Número de pasajeros" min="1" required>
+                </div>
+
+                <!-- Fecha de viaje -->
+                <div class="form-grupo">
+                    <label for="fecha-viaje">Fecha de viaje</label>
+                    <input type="date" id="fecha-viaje" class="form-control" required>
+                </div>
+
+                <!-- Tipo de plan -->
+                <div class="form-grupo">
+                    <label>Tipo de plan</label>
+                    <div class="radio-grupo">
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_plan" value="completo" checked> Plan Completo
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_plan" value="hotel"> Solo Hotel
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Mensaje / Detalles adicionales -->
+                <div class="form-grupo">
+                    <textarea class="form-control" placeholder="Tienes algo adicional..."></textarea>
+                </div>
+
+                 <!-- Protección de Datos (Estilos directos en HTML) -->
+                <div class="form-grupo" style="margin: 25px 0; display: flex; align-items: flex-start; gap: 12px;">
+                    <input type="checkbox" id="proteccion-datos" required style="accent-color: #db2777; width: 18px; height: 18px; margin-top: 3px; cursor: pointer;">
+                    <label for="proteccion-datos" style="font-size: 13.5px; color: #475569; font-family: 'Poppins', sans-serif; line-height: 1.5; cursor: pointer; margin: 0;">
+                        Autorizo el tratamiento de mis datos personales de acuerdo con la <strong style="color: #002147;">Política de Protección de Datos</strong> y los términos de servicio.
+                    </label>
+                </div>
+
+                <!-- Botón de Envío -->
+                <div class="form-grupo" style="margin-top: 30px;">
+                    <button type="submit" class="btn-cotizar">Solicitar Cotización</button>
+                </div>
+
+            </form>
+        </div>
+
+    </main>
+
+   
+
+
+    <!-- Contenedores modulares para Footer, WhatsApp y Cookies -->
+    <div id="footer-container"></div>
+    <div id="whatsapp-container"></div>
+    <div id="cookies-container"></div>
+
+    <!-- Scripts externos independientes -->
+    <script src="js/script.js"></script>
+</body>
+</html>

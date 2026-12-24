@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conócenos - Blanquita Viajes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="margin: 0; font-family: 'Poppins', sans-serif; background-color: #f8fafc; color: #1e293b;">
+
+    <!-- Contenedor del Encabezado (Navbar modular) -->
+    <div id="encabezado-container"></div>
+
+    <!-- BANNER CON IMAGEN ESTÁTICA -->
+    <header style="position: relative; color: white; height: 240px; overflow: hidden; display: flex; align-items: center; justify-content: center; background-color: #001529;">
+        <img src="image/conocenos.png" alt="Conócenos - Blanquita Viajes" style="width: 100%; height: 100%; object-fit: cover;">
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL: ¿QUIÉNES SOMOS? -->
+    <main style="max-width: 1200px; margin: 60px auto; padding: 0 20px;">
+        
+        <section style="display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center; margin-bottom: 80px;">
+            <div>
+                <h2 style="font-size: 32px; font-weight: 700; color: #002147; margin-bottom: 20px; line-height: 1.2;">¿QUIÉNES SOMOS?</h2>
+                <p style="font-size: 14.5px; color: #475569; line-height: 1.8; margin: 0; text-align: justify;">
+                    Creemos que siempre hay un lugar nuevo por conocer y una experiencia esperando por ser vivida. Somos una agencia de viajes que reúne diferentes opciones turísticas para quienes desean explorar Colombia y otros rincones del mundo. A través de paquetes, circuitos y alternativas de alojamiento, buscamos que cada viajero encuentre una propuesta que conecte con sus intereses y con la experiencia que quiere disfrutar.
+                </p>
+            </div>
+            
+            <!-- CARRUSEL AUTOMÁTICO DE FOTOS DE AGENTES -->
+            <div class="carrusel-container" id="carruselAgentes">
+                <div class="carrusel-slide active">
+                    <img src="image/a-1.jpg" alt="Equipo de agentes 1">
+                </div>
+                <div class="carrusel-slide">
+                    <img src="image/a-2.jpg" alt="Equipo de agentes 2">
+                </div>
+                <div class="carrusel-slide">
+                    <img src="image/a-3.jpg" alt="Equipo de agentes 3">
+                </div>
+                <div class="carrusel-slide">
+                    <img src="image/a-4.jpg" alt="Equipo de agentes 4">
+                </div>
+
+                <!-- Indicadores (Puntos automáticos) -->
+                <div class="carrusel-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ¿POR QUÉ PREFERIRNOS? -->
+        <section style="margin-bottom: 80px; text-align: center;">
+            <h2 style="font-size: 28px; font-weight: 700; color: #002147; margin-bottom: 40px;">
+                <span class="titulo-maquina" id="textoMaquinaria">¿POR QUÉ PREFERIRNOS?</span>
+            </h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; text-align: left;">
+                <div class="tarjeta-preferirnos">
+                    <div style="width: 45px; height: 45px; background: #e0f2fe; color: #0284c7; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-weight: 700;">01</div>
+                    <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin: 0; text-align: justify;">
+                        <strong style="color: #002147; display: block; margin-bottom: 8px;">Experiencias para todos los gustos:</strong> Descanso, diversión, aventura, cultura y recorridos por lugares fascinantes.
+                    </p>
+                </div>
+
+                <div class="tarjeta-preferirnos">
+                    <div style="width: 45px; height: 45px; background: #fee2e2; color: #dc2626; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-weight: 700;">02</div>
+                    <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin: 0; text-align: justify;">
+                        <strong style="color: #002147; display: block; margin-bottom: 8px;">Un mundo de posibilidades:</strong> Opciones para descubrir destinos nacionales e internacionales, desde playas hasta grandes ciudades.
+                    </p>
+                </div>
+
+                <div class="tarjeta-preferirnos">
+                    <div style="width: 45px; height: 45px; background: #fef3c7; color: #d97706; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-weight: 700;">03</div>
+                    <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin: 0; text-align: justify;">
+                        <strong style="color: #002147; display: block; margin-bottom: 8px;">Planes que inspiran:</strong> Alternativas para escapadas, vacaciones familiares, celebraciones y recorridos especiales.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FRANJA INFERIOR: MISIÓN Y VISIÓN (Estilo Welcome) -->
+    <section style="background-color: #dbeafe; padding: 70px 20px; border-top: 1px solid #bfdbfe; border-bottom: 1px solid #bfdbfe;">
+        <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+            
+            <div>
+                <h3 style="font-size: 26px; font-weight: 700; color: #002147; margin-bottom: 20px;">MISIÓN</h3>
+                <p style="font-size: 14.5px; color: #334155; line-height: 1.8; margin: 0; text-align: justify;">
+                    Ofrecer alternativas turísticas que conecten a las personas con nuevos lugares, culturas y experiencias. Desde disfrutar de las playas del Caribe colombiano, recorrer las calles de Europa o vivir una aventura en Medio Oriente, queremos acercar a cada viajero a ese lugar que siempre ha querido conocer. Nos mueve la ilusión de que cada experiencia se convierta en un recuerdo especial.
+                </p>
+            </div>
+
+            <div>
+                <h3 style="font-size: 26px; font-weight: 700; color: #002147; margin-bottom: 20px;">VISIÓN</h3>
+                <p style="font-size: 14.5px; color: #334155; line-height: 1.8; margin: 0; text-align: justify;">
+                    Posicionarnos como una agencia de viajes reconocida por su oferta de experiencias nacionales e internacionales, llegando a más viajeros y acompañándolos en el descubrimiento de nuevos lugares. Queremos seguir creciendo, ampliar nuestras oportunidades y convertirnos en una marca que inspire confianza y motive a las personas a hacer realidad sus sueños de viajar.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+        <div id="redes-comunidad-container"></div>
+    <!-- Contenedores modulares para Footer, WhatsApp y Cookies -->
+    <div id="footer-container"></div>
+    <div id="whatsapp-container"></div>
+    <div id="cookies-container"></div>
+
+
+    <!-- Scripts externos independientes -->
+    <script src="js/script.js"></script>
+    <script src="js/conocenos.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<header class="encabezado">
+    <div class="header-tradicional">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="image/Blanquita-viajes-LOGO.png" alt="Blanquita Viajes">
+        </a>
+
+        <!-- 1. NAVBAR DE ESCRITORIO (Con el icono en el botón de reserva) -->
+        <nav class="nav-escritorio">
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li class="menu-desplegable" style="position: relative;">
+                    <a href="destinos.html" style="text-decoration: none;">Destinos ▾</a>
+                    <!-- Submenú con estilos en línea forzados para que no falle -->
+                    <ul class="submenu" style="list-style: none !important; padding: 10px 0 !important; margin: 0 !important; display: none; position: absolute !important; top: 100% !important; left: 0 !important; background: #ffffff !important; border-radius: 12px !important; box-shadow: 0 10px 30px rgba(0,0,0,0.15) !important; min-width: 180px !important; z-index: 9999 !important; padding-top: 10px !important;">
+                        <li style="list-style: none !important; margin: 0 !important; padding: 0 !important;">
+                            <a href="des-nacio.html" style="text-decoration: none !important; color: #002147 !important; padding: 10px 20px !important; display: block !important; font-size: 14px !important; font-weight: 500 !important; text-align: left !important; white-space: nowrap !important;">Nacionales</a>
+                        </li>
+                        <li style="list-style: none !important; margin: 0 !important; padding: 0 !important;">
+                            <a href="des-inter.html" style="text-decoration: none !important; color: #002147 !important; padding: 10px 20px !important; display: block !important; font-size: 14px !important; font-weight: 500 !important; text-align: left !important; white-space: nowrap !important;">Internacionales</a>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="mis15.html">Excursiones Mis 15</a></li>
+                <li><a href="cotizar.html">Cotizar</a></li>
+            </ul>
+        </nav>
+
+        <!-- 2. NAVBAR MÓVIL (Limpio, sin icono, solo texto) -->
+        <nav class="nav-movil">
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li class="menu-desplegable">
+                    <a href="destinos.html">Destinos ▾</a>
+                    <ul class="submenu">
+                        <li><a href="des-nacio.html">Nacionales</a></li>
+                        <li><a href="des-inter.html">Internacionales</a></li>
+                    </ul>
+                </li>
+                <li><a href="mis15.html">Mis 15</a></li>
+            </ul>
+            <!-- Botón exclusivo para móvil (sin icono) -->
+            <div class="accion-reserva-movil">
+                <a href="mi-reserva.html" class="btn-reservar-movil">Mi Reserva</a>
+            </div>
+        </nav>
+
+        <!-- Botón de Mi Reserva Escritorio (CON ICONO) -->
+        <div class="accion-reserva">
+        <a href="mi-reserva.html" class="btn-reservar btn-reservar-escritorio">
+        <img src="image/usuario.png" alt="" class="icono-btn-reserva">
+        <span>Mi Reserva</span>
+    </a>
+</div>
+    </div>
+</header>
